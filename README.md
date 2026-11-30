@@ -19,7 +19,7 @@ Send a sitekey and URL, get back a `P1_` token your form can submit — or send 
 | Returns | a `P1_` token, ready to submit | tile selections, click points or drag boxes |
 | Endpoint | `POST https://api.ninetile.io/v1/solves` | `POST https://api.ninetile.io/v1/recognize` |
 | For | integrations that want the whole challenge solved | integrations that run their own browser and only need the answer |
-| Price | **$2 per 1,000** successful tokens flat; **$5 per 1,000** for Enterprise | **$0.30 per 1,000** successful answers |
+| Price | **$1 per 1,000** successful tokens flat; **$5 per 1,000** for Enterprise | **$0.30 per 1,000** successful answers |
 
 Prepaid USD. Failed, cancelled and expired solves and unanswerable puzzles are never charged.
 
