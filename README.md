@@ -19,9 +19,11 @@ Send a sitekey and URL, get back a `P1_` token your form can submit — or send 
 | Returns | a `P1_` token, ready to submit | tile selections, click points or drag boxes |
 | Endpoint | `POST https://api.ninetile.io/v1/solves` | `POST https://api.ninetile.io/v1/recognize` |
 | For | integrations that want the whole challenge solved | integrations that run their own browser and only need the answer |
-| Price | **$1 per 1,000** successful tokens flat; **$5 per 1,000** for Enterprise | **$0.30 per 1,000** successful answers |
+| Price | **$1 per 1,000** standard tokens; **$2.50 per 1,000** Enterprise; **$5 per 1,000** on Strict Targets | **$0.30 per 1,000** successful answers |
 
-Prepaid USD. Failed, cancelled and expired solves and unanswerable puzzles are never charged.
+Prepaid USD, charged per 1,000 successful requests from one balance. What the request carries decides the token rate: `type: "hcaptcha"` with no `rqdata` is standard at **$1.00**; `type: "hcaptcha_enterprise"`, or any request carrying `rqdata`, is Enterprise at **$2.50**; Enterprise on one of the 12 listed Strict Target pages (Discord, Steam, Epic Games and Riot Games), or with `browser: true`, is **$5.00**. Enterprise tokens are bound to the IP that solved them, so an Enterprise request needs your own `proxy` — one sent without it is refused up front and never charged. Steam's `/join` page is the one listed page that needs no proxy. Eligible accounts also get up to 30 free recognition requests per UTC day. Full rates and routing conditions: [ninetile.io/pricing](https://ninetile.io/pricing).
+
+Failed, cancelled and expired solves and unanswerable puzzles are never charged.
 
 ## Install
 
